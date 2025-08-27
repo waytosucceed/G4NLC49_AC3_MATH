@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Ruby eats breakfast at the time shown in the clock. Tell the time shown in clock<br><img style='width:30%' src='./question/11.png'>",
+    "options": ["10:15 PM", "10:15 AM", "9:15 AM", "9:15 AM"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "He went to play outside in the afternoon at 4. What is the correct time?",
+    "options": ["4 AM", "4 PM"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Ruby goes to sleep at night usually in the time shown in the clock below. What is the time?<br><img style='width:30%' src='./question/12.png'>",
+    "options": ["10:11 PM", "10:10 PM", "10:10 AM", "10:11 AM"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Ruby is riding the bicycle home from school in the afternoon. The clock shows 3. What time is it?",
+    "options": ["3 PM", "3 AM"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Ruby is helping her uncle in the garden in the morning. The clock shows:<br><img style='width:35%' src='./question/13.png'><br> What time is it?",
+    "options": ["9 PM", "9 AM"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "A clock shows this time at noon, what time is it?<br><img style='width:35%' src='./question/14.png'>",
+    "options": ["11 AM", "11 PM"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7",
+    "question": "A digital clock shows this time in morning. What time is it?<br><img style='width:35%' src='./question/15.png'><br>",
+    "options": ["7 PM", "7 AM"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Ruby is getting dressed in the morning. The clock in his room shows:<br><img style='width:35%' src='./question/16.png'><br> What time is it?",
+    "options": ["10:25 AM", "10:25 PM"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9",
+    "question": "What time is shown in the clock in the morning?<br><img style='width:35%' src='./question/17.png'><br>",
+    "options": ["11:45 AM", "11:45 PM"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "What time is shown on the clock in the evening?<br><img style='width:35%' src='./question/18.png'><br>",
+    "options": ["4:00 AM", "4:00 PM"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "An analog clock shows 10 AM in the morning. What is the time in a 24 hour clock?",
+    "options": ["22:00", "10:00"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "In evening at 4, Ruby went out for his piano class. Help him to find the digital time.",
+    "options": ["04:00", "16:00"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "When Ruby looks at clock in evening, it shows this time. Help him find the digital time.<br><img style='width:35%' src='./question/20.png'><br>",
+    "options": ["15:45", "3:45"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14",
+    "question": "In the evening at 4, Ruby went out with friends. What is the time in a 24 hour format?",
+    "options": ["04:00", "16:00"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "What is 12 PM noon in 24 hour time?",
+    "options": ["12:00", "00:00"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16",
+    "question": "What is the 24 hour time shown in the clock below?<br><img style='width:35%' src='./question/19.png'><br>",
+    "options": ["08:45", "20:45"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17",
+    "question": "Convert this 24 hour time shown to analog time.<br><img style='width:35%' src='./question/21.png'><br>",
+    "options": ["9:30 AM", "9:30 PM"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Convert the 24 hour time 17:30 to analog time.",
+    "options": ["5:30 AM", "5:30 PM"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19",
+    "question": "Convert 19:05 to the analog time.",
+    "options": ["6:05 AM", "6:05 PM"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20",
+    "question": "Convert 24 hour time 13:15 to analog time.",
+    "options": ["1:15 AM", "1:15 PM"],
+    "correct": 1
+  }
+]
